@@ -1,0 +1,12 @@
+{
+  "name": "aula-pratica-k6",
+  "version": "1.0.0",
+  "description": "Aula prática de testes de desempenho, carga, estresse e volume com k6",
+  "private": true,
+  "scripts": {
+    "api": "node api/servidor.js",
+    "api:otimizado": "node api/servidor.js --otimizado"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
