@@ -59,7 +59,7 @@ export default function () {   // o que cada usuário faz
    ```
 3. Baixe o projeto e abra no VS Code:
    ```bash
-   git clone https://github.com/SEU-USUARIO/aula-k6.git
+   git clone https://github.com/SAVictordev/Testes-de-desempenho-carga-e-estresse.git
    cd aula-k6
    code .
    ```
