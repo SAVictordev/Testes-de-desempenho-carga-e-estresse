@@ -195,4 +195,4 @@ aula-k6/
 
 - Documentação do k6: <https://grafana.com/docs/k6/latest/>
 - Tipos de teste: <https://grafana.com/docs/k6/latest/testing-guides/test-types/>
-- JMeter: <https://jmeter.apache.org/> · Gatling: <https://gatling.io/>
+
