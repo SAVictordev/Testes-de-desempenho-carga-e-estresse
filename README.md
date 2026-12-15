@@ -65,7 +65,6 @@ export default function () {   // o que cada usuário faz
    ```
 4. Abra **dois terminais** do tipo **Command Prompt** (cmd). No VS Code, clique na setinha ao lado do **+** do terminal e escolha **Command Prompt**. Com `Ctrl + Shift + 5`, o terminal se divide em dois.
 
-> Todos os comandos deste roteiro são para o **cmd**. A linha do terminal deve começar com `C:\...>`.
 
 ---
 
@@ -146,7 +145,6 @@ Rode o **Passo 3** de novo e compare:
 
 O esperado é que **todas** as rotas fiquem mais rápidas, não só o relatório.
 
-> 🎯 **Lição:** um gargalo num único ponto pode deixar o sistema inteiro lento.
 
 ---
 
