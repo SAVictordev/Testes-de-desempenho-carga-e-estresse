@@ -1,7 +1,7 @@
 # Aula prática: testes de desempenho com k6
 
 > **Tema 4: Ferramentas para teste de desempenho, carga e estresse**
-> **Grupo:** Victor e Jaqueline · **Ferramenta:** [k6](https://grafana.com/docs/k6/latest/) · **Duração:** 15 min
+> **Ferramenta:** [k6](https://grafana.com/docs/k6/latest/) ·
 
 Nesta aula, vamos simular 20 usuários numa API, descobrir onde ela trava, corrigir o problema e provar com números que a correção funcionou.
 
